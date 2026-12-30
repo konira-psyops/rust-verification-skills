@@ -1,0 +1,58 @@
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Versão original | Rust e Kani
+Grade Rust | 46656 entradas | 0 divergências
+Checking harness provas::pos_condicao...
+VERIFICATION:- SUCCESSFUL
+Checking harness provas::composicao...
+ ** 2 of 2 cover properties satisfied
+VERIFICATION:- SUCCESSFUL
+Checking harness provas::contrato...
+ ** 4 of 4 cover properties satisfied
+VERIFICATION:- SUCCESSFUL
+Complete - 3 successfully verified harnesses, 0 failures, 3 total.
+
+Controle negativo | estreitamento
++ let pedido = i32::try_from(pedido).ok()? as u32;
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Primeira diferença em (0, 2147483648, 2147483648)
+Grade Rust | 46656 entradas | 70 divergências
+Checking harness provas::pos_condicao...
+VERIFICATION:- FAILED
+Complete - 0 successfully verified harnesses, 1 failures, 1 total.
+  left: None
+ right: Some(2147483648)
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Defeito confirmado pela pós-condição. Falha esperada.
+
+Controle negativo | igualdade
++ if usado.checked_add(pedido) == Some(limite) { return None; }
+  left: None
+ right: Some(0)
+  left: None
+ right: Some(0)
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Primeira diferença em (0, 0, 0)
+Grade Rust | 46656 entradas | 543 divergências
+Checking harness provas::pos_condicao...
+VERIFICATION:- FAILED
+Complete - 0 successfully verified harnesses, 1 failures, 1 total.
+Checking harness provas::composicao...
+ ** 2 of 2 cover properties satisfied
+VERIFICATION:- FAILED
+Complete - 0 successfully verified harnesses, 1 failures, 1 total.
+Defeito confirmado pela pós-condição. Falha esperada.
+
+Controle negativo | sentinela
++ if pedido == u32::from(u16::MAX) { return None; }
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Grade Rust | 46656 entradas | 0 divergências
+Checking harness provas::pos_condicao...
+VERIFICATION:- FAILED
+Complete - 0 successfully verified harnesses, 1 failures, 1 total.
+  left: None
+ right: Some(65535)
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+Defeito confirmado pela pós-condição. Falha esperada.

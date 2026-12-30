@@ -1,0 +1,17 @@
+[package]
+name = "limites"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+path = "memoria.rs"
+
+[dev-dependencies]
+loom = "0.7"
+
+[[test]]
+name = "concorrencia"
+path = "concorrencia.rs"
+
+[workspace]

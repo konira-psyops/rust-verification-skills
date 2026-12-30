@@ -1,0 +1,33 @@
+Verus
+  Version: 0.2026.12.21.5012ae9
+  Profile: release
+  Platform: linux_x86_64
+  Toolchain: 1.100.1-x86_64-unknown-linux-gnu (overridden by environment variable RUSTUP_TOOLCHAIN)
+
+
+Verus | contratos
+verification results:: 4 verified, 0 errors
+
+
+
+Verus | limites
+verification results:: 4 verified, 0 errors
+
+
+
+Verus | falha_esperada
+verification results:: 1 verified, 1 errors
+
+error: postcondition not satisfied
+ --> verus/falha_esperada.rs:7:13
+  |
+7 |     ensures r == ((u as int) + (p as int) <= (l as int)),
+  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+8 | {
+9 |     (u as u64) + (p as u64) < (l as u64)
+  |     ------------------------------------ at the end of the function body
+
+error: aborting due to 1 previous error
+
+
+Controle negativo confirmado.

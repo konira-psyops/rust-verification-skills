@@ -1,0 +1,28 @@
+[
+  {
+    "harness": "fila::provas::base",
+    "coberturas": [],
+    "assercoes": ["fila inicial valida e vazia"]
+  },
+  {
+    "harness": "fila::provas::inserir",
+    "coberturas": ["cheia", "volta ao zero"],
+    "assercoes": [
+      "representacao apos insercao", "devolve item recusado", "recusa preserva fila",
+      "aceita com espaco", "insercao aumenta tamanho", "preserva prefixo", "insere no fim"
+    ]
+  },
+  {
+    "harness": "fila::provas::retirar",
+    "coberturas": ["vazia", "remove na borda"],
+    "assercoes": [
+      "representacao apos retirada", "retirada vazia sem item", "retirada vazia preserva fila",
+      "retira primeiro", "retirada reduz tamanho", "preserva sufixo"
+    ]
+  },
+  {
+    "harness": "saldo::provas::direto",
+    "coberturas": ["esgota saldo", "recusa sem escrita"],
+    "assercoes": ["decisao do debito", "saldo apos debito"]
+  }
+]

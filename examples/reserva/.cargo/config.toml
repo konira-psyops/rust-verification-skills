@@ -1,0 +1,6 @@
+[alias]
+demo = "run --quiet --locked --manifest-path xtask/Cargo.toml -- demo"
+provar = "run --quiet --locked --manifest-path xtask/Cargo.toml -- provar"
+sentinela = "run --quiet --locked --manifest-path xtask/Cargo.toml -- sentinela"
+verificar = "run --quiet --locked --manifest-path xtask/Cargo.toml -- verificar"
+provas-verus = "run --quiet --locked --manifest-path xtask/Cargo.toml -- verus"
