@@ -1,6 +1,7 @@
 ---
 name: rust-verus
 description: Escreva e depure provas dedutivas em Rust com Verus e vstd. Use para verus!, contratos requires e ensures, laços, indução, decreases, triggers, Seq, Map, multiconjuntos, estado mutável e aritmética de máquina.
+license: MIT
 ---
 
 # Provar propriedades com Verus

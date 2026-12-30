@@ -15,6 +15,7 @@ Por exemplo, o download de [rust-kani](../skills/rust-kani/SKILL.md) preserva es
 
 ```text
 rust-kani/
+├── LICENSE
 ├── SKILL.md
 ├── assets/
 │   ├── Cargo.toml

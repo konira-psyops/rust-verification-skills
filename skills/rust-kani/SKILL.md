@@ -1,6 +1,7 @@
 ---
 name: rust-kani
 description: Crie e depure provas simbólicas em Rust com cargo kani e CBMC. Use para harnesses de estado, assume, cover, unwind, contratos mutáveis com old e modifies, proof_for_contract, stub_verified, playback e regressões.
+license: MIT
 ---
 
 # Verificar Rust com Kani

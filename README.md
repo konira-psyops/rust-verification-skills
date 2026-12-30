@@ -50,3 +50,7 @@ Para auditar uma prova que continua passando após uma alteração suspeita, exp
 - [Ler o artigo](docs/artigo.md) ou a [proposta técnica](docs/proposta.md) — origem do experimento e limites das garantias.
 
 A coleção segue o formato [Agent Skills](https://agentskills.io/specification) e se inspira nas [skills do Rattle e do AnTT](https://github.com/anthropics/rattle/tree/main/skills).
+
+## Licença
+
+[MIT](LICENSE). Cada skill inclui uma cópia da licença para distribuição independente.

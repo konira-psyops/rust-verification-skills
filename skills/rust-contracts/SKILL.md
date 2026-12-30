@@ -1,6 +1,7 @@
 ---
 name: rust-contracts
 description: Transforme requisitos de APIs Rust em contratos verificáveis, oráculos e testes diferenciais. Use para revisar rollback, otimizações, índices, memória unsafe com Miri, escalonamentos com Loom ou escolher entre testes, Kani e Verus.
+license: MIT
 ---
 
 # Projetar um contrato em Rust
